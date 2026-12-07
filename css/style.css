@@ -1,0 +1,292 @@
+/* עיצוב כללי ותמונת רקע של הג'ונגל */
+body {
+  text-align: center;
+  background-color: #1b3b2b;
+  background-image: url("../images/jungle.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+  font-family: "Bangers", system-ui;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* חלק עליון במרכז (מעל שכבת הפינות) */
+header {
+  position: relative;
+  z-index: 20;
+  max-width: 650px;
+  margin: 0 auto;
+  padding-top: 20px;
+  pointer-events: none; /* מאפשר ללחוץ גם אם אלמנט קרוב לשוליים */
+}
+
+header * {
+  pointer-events: auto;
+}
+
+/* כותרת ראשית */
+#title {
+  font-size: 4rem;
+  color: #f4f1de;
+  font-family: "Luckiest Guy", cursive;
+  text-shadow: 4px 4px 0px #14281d;
+  margin: 0 0 5px;
+  letter-spacing: 3px;
+}
+
+/* פסקת ההסבר */
+header p {
+  font-size: 1.5rem;
+  color: #e9c46a;
+  text-shadow: 2px 2px 4px #000000;
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+}
+
+/* כפתור הפעלת מוזיקת רקע */
+#musicButton {
+  font-family: "Bangers", system-ui;
+  font-size: 1.3rem;
+  letter-spacing: 1.5px;
+  padding: 10px 22px;
+  background-color: #e76f51;
+  color: white;
+  border: 3px solid #264653;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#musicButton:hover {
+  background-color: #f4a261;
+  transform: scale(1.05);
+}
+
+/* --- זירת הג'ונגל: פרוסה על כל המסך --- */
+.set {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 5;
+}
+
+/* עיצוב בסיסי משותף לכל הכפתורים */
+.animal {
+  position: absolute;
+  outline: none;
+  border: 5px solid #2a9d8f;
+  font-family: "Bangers", system-ui;
+  color: #ffbe0b;
+  text-shadow: 3px 3px 0px #000000;
+  border-radius: 50%;
+  text-align: center;
+  background-color: white;
+  background-size: cover;
+  background-position: center top;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.65);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 5px;
+}
+
+.animal:hover {
+  border-color: #ffbe0b;
+  z-index: 15;
+}
+
+/* =========================================================
+   1. צמרת הג'ונגל (בפינות העליונות באותו קו עם הכותרת!)
+   מכוסים בעלים (leavs) ובקופים (monkey)
+   ========================================================= */
+
+/* מירי - פינה שמאלית עליונה (מכוסה בעלים) */
+.miri {
+  background-image: url("../images/miri.jpeg");
+  width: 155px;
+  height: 155px;
+  font-size: 2.8rem;
+  top: 20px;
+  left: 3%;
+  transform: rotate(-4deg);
+}
+
+/* לפיד - פינה ימנית עליונה (מכוסה בקוף) */
+.lapid {
+  background-image: url("../images/lapid.jpeg");
+  width: 165px;
+  height: 165px;
+  font-size: 3rem;
+  top: 18px;
+  right: 3%;
+  transform: rotate(5deg);
+}
+
+/* איתמר - צד שמאל קצת מתחת לפינה (מכוסה בעלים) */
+.itamar {
+  background-image: url("../images/itamar.webp");
+  width: 145px;
+  height: 145px;
+  font-size: 2.7rem;
+  top: 28%;
+  left: 14%;
+  transform: rotate(6deg);
+}
+
+/* טלי - צד ימין קצת מתחת לפינה (מכוסה בקוף) */
+.tali {
+  background-image: url("../images/tali.jpeg");
+  width: 150px;
+  height: 150px;
+  font-size: 2.8rem;
+  top: 27%;
+  right: 14%;
+  transform: rotate(-5deg);
+}
+
+/* =========================================================
+   2. קרקע הג'ונגל (בחלק התחתון - עומדים על האדמה!)
+   מכוסים בעצים (tree) ובעצי בננות (bananatree)
+   ========================================================= */
+
+/* ביבי - שמאל למטה (עץ בננות) */
+.bibi {
+  background-image: url("../images/bibi.jpg");
+  width: 195px;
+  height: 195px;
+  font-size: 3.5rem;
+  bottom: 20px;
+  left: 5%;
+  transform: rotate(-3deg);
+}
+
+/* נפתלי - מרכז-שמאל למטה (עץ) */
+.naftali {
+  background-image: url("../images/naftali.avif");
+  width: 175px;
+  height: 175px;
+  font-size: 3.2rem;
+  bottom: 25px;
+  left: 30%;
+  transform: rotate(3deg);
+}
+
+/* יאיר גולן - מרכז-ימין למטה (עץ בננות) */
+.yairg {
+  background-image: url("../images/yair.jpg");
+  width: 170px;
+  height: 170px;
+  font-size: 3.1rem;
+  bottom: 22px;
+  right: 30%;
+  transform: rotate(-4deg);
+}
+
+/* אביגדור - ימין למטה (עץ) */
+.avigdor {
+  background-image: url("../images/avigdor.jpg");
+  width: 190px;
+  height: 190px;
+  font-size: 3.4rem;
+  bottom: 20px;
+  right: 5%;
+  transform: rotate(4deg);
+}
+
+/* --- שכבת ההסתרה: עצים, עלים וקופים --- */
+.animal::after {
+  content: "";
+  position: absolute;
+  top: -22%;
+  left: -20%;
+  width: 140%;
+  height: 140%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.35s ease;
+  z-index: 2;
+}
+
+/* העצים בתחתית יושבים ממש על הקרקע (bottom: -15px) */
+.bibi::after,
+.yairg::after,
+.naftali::after,
+.avigdor::after {
+  top: auto;
+  bottom: -15px;
+  height: 155%;
+  background-position: bottom center;
+}
+
+.bibi::after,
+.yairg::after {
+  background-image: url("../images/bananatree.png");
+}
+
+.miri::after,
+.itamar::after {
+  background-image: url("../images/leavs.png");
+}
+
+.naftali::after,
+.avigdor::after {
+  background-image: url("../images/tree.png");
+}
+
+.lapid::after,
+.tali::after {
+  background-image: url("../images/monkey.png");
+}
+
+/* במעבר עכבר - האלמנט המסתיר זז הצידה וחושף את הדמות */
+.animal:nth-child(odd):hover::after {
+  transform: translate(65%, -10%) rotate(22deg) scale(0.85);
+  opacity: 0.7;
+}
+
+.animal:nth-child(even):hover::after {
+  transform: translate(-65%, -10%) rotate(-22deg) scale(0.85);
+  opacity: 0.7;
+}
+
+/* אפקט לחיצה (מופעל דרך ה-JavaScript) */
+.pressed {
+  box-shadow: 0 3px 4px 0 #dbedf3;
+  opacity: 0.7;
+  transform: scale(0.9) !important;
+}
+
+/* --- רספונסיביות: בטאבלט ובמובייל חוזרים לפריסת Flexbox גמישה --- */
+@media (max-width: 950px) {
+  .set {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 30px 15px 50px;
+    box-sizing: border-box;
+  }
+
+  .animal {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+  }
+}
